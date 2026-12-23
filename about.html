@@ -1,72 +1,32 @@
 <!DOCTYPE html>
 <html lang="it">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Su di Me | Mario Chiappini</title>
-    <link rel="stylesheet" href="style.css">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;900&display=swap" rel="stylesheet">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chi sono | Mario Chiappini</title>
+<meta name="description" content="Portfolio di Mario Chiappini: data engineering, backend e sicurezza informatica.">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Instrument+Sans:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <div class="page-wrapper">
-        <header class="hero" id="hero">
-            <div id="particles-js"></div>
-            <nav class="top-nav">
-                <a href="index.html" class="nav-button">Home</a>
-                <a href="cv.html" class="nav-button">CV</a>
-            </nav>
-            <div class="hero-content">
-                <h1>Qualcosa in più su di me</h1>
-                <p class="subtitle">Tra codice, passioni e un pizzico di nostalgia</p>
-            </div>
-        </header>
-
-        <main>
-            <section id="about-me-details" class="fade-in-section">
-                <div class="about-grid">
-                    <div class="about-text">
-                        <h2>Un Informatico in Crescita</h2>
-                        <p>
-                            Il mio percorso nel mondo della tecnologia è iniziato con una solida base accademica: ho conseguito la <strong>laurea triennale in Informatica con votazione, 100/110</strong>. Questa esperienza non solo mi ha fornito le competenze tecniche fondamentali, ma ha anche acceso in me una curiosità insaziabile. Attualmente, sto proseguendo la mia formazione con la <strong>laurea magistrale in Informatica</strong>, un'avventura che mi permette di approfondire le aree che più mi affascinano.
-                        </p>
-                        <p>
-                            Sono particolarmente attratto dai mondi della <strong>cybersecurity</strong> e dell'<strong>Intelligenza Artificiale</strong>, due campi in continua evoluzione che rappresentano il futuro della tecnologia. La mia specializzazione principale è lo sviluppo software, con un amore particolare per la versatilità e la potenza di <strong>Python</strong>. Tuttavia, mi diverto anche a esplorare il lato creativo del web, cimentandomi nel front-end con <strong>HTML5, CSS3 e JavaScript</strong> per dare vita a interfacce pulite e funzionali.
-                        </p>
-                    </div>
-                    <div class="about-image">
-                        <img src="images/profile.png" alt="La tua immagine profilo" class="profile-img">
-                    </div>
-                </div>
-            </section>
-
-            <section id="passions" class="fade-in-section">
-                <h2>Oltre il Codice: Le Mie Passioni</h2>
-                <p>
-                    Quando non sono immerso nel codice, la mia vita è un colorato mosaico di passioni. Sono un grande appassionato di <strong>videogames e cultura pop</strong>. Adoro perdermi nelle storie epiche e nei mondi fantastici di <strong>anime e manga</strong>, che per me sono una fonte inesauribile di ispirazione.
-                </p>
-                <p>
-                    Come ogni buon "classe '90", ho un debole per il collezionismo. Le mie raccolte di carte, tra cui <strong>Pokémon, Digimon e Yu-Gi-Oh!</strong>, sono un piccolo tesoro che custodisco con orgoglio. In passato, ho anche condiviso queste passioni con una piccola community su <strong>Twitch</strong>, dove come streamer raccontavo le mie avventure videoludiche e i miei interessi, creando momenti di gioco e puro divertimento.
-                </p>
-            </section>
-
-            <section id="vinted-profile" class="about-section fade-in-section">
-                <h2>Vinted</h2>
-                <p>
-                Nel mio viaggio tra passioni e collezionismo, ho trovato un modo unico per dare nuova vita a oggetti che amo: compro, scambio e vendo carte collezionabili e tanto altro su <a href="https://www.vinted.it/member/64530066" target="_blank" rel="noopener noreferrer">Vinted</a>. È più di un semplice scambio, è condividere storie, riscoprire tesori e connettersi con chi condivide la stessa passione.</p>
-                <p>Ricordati di seguirmi per rimanere aggiornato!!</p>
-            </section>
-
-        </main>
-
-        <footer class="fade-in-section">
-            <p>&copy; 2025 Mario Chiappini. Realizzato con ❤️ e codice.</p>
-        </footer>
-    </div>
-    
-    <script src="https://cdn.jsdelivr.net/npm/tsparticles@2.9.3/tsparticles.bundle.min.js"></script>
-    <script src="particles-config.js"></script>
-    <script src="script.js"></script>
+<header class="bar wrap"><a class="brand" href="index.html">Mario Chiappini</a><nav><a href="index.html">Home</a><a href="about.html" aria-current="page">Chi sono</a><a href="cv.html">CV</a></nav></header>
+<main class="wrap">
+<section class="hero split">
+<div><h1>Qualcosa in più su di me</h1><p class="lead">Tra codice, passioni e un pizzico di nostalgia.</p></div>
+<img class="avatar" src="images/profile.png" alt="Foto di Mario Chiappini" onerror="this.remove()">
+</section>
+<section class="prose"><h2>Un informatico in crescita</h2>
+<p>Il mio percorso nella tecnologia è iniziato con una solida base accademica: ho conseguito la <strong>laurea triennale in Informatica con votazione 100/110</strong>, che mi ha dato le competenze fondamentali e acceso una curiosità insaziabile. Ora proseguo con la <strong>laurea magistrale in Informatica</strong>.</p>
+<p>Mi attraggono soprattutto la <strong>cybersecurity</strong> e l’<strong>intelligenza artificiale</strong>. La mia specializzazione principale è lo sviluppo software, in particolare in <strong>Python</strong>, ma mi diverto anche con il front-end in HTML, CSS e JavaScript.</p></section>
+<section class="prose"><h2>Oltre il codice</h2>
+<p>Sono un grande appassionato di videogames e cultura pop, e le storie di anime e manga sono per me una fonte inesauribile di ispirazione.</p>
+<p>Da buon “classe ’90” colleziono carte Pokémon, Digimon e Yu-Gi-Oh!. In passato ho condiviso queste passioni con una piccola community su Twitch.</p></section>
+<section class="prose"><h2>Vinted</h2>
+<p>Compro, scambio e vendo carte collezionabili e tanto altro. <a href="https://www.vinted.it/member/64530066" target="_blank" rel="noopener">Seguimi su Vinted</a> per rimanere aggiornato.</p></section>
+</main>
+<footer class="wrap"><p>© <span id="year">2026</span> Mario Chiappini</p>
+<p class="links"><a href="mailto:mrchppn0@gmail.com">Email</a><a href="https://github.com/Mariochiappini1996" target="_blank" rel="noopener">GitHub</a><a href="https://www.linkedin.com/in/mario-chiappini-a55146272/" target="_blank" rel="noopener">LinkedIn</a><a href="https://www.instagram.com/mariochiappini_/" target="_blank" rel="noopener">Instagram</a><a href="https://www.vinted.it/member/64530066" target="_blank" rel="noopener">Vinted</a></p></footer>
+<script src="script.js"></script>
 </body>
 </html>

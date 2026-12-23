@@ -1,84 +1,26 @@
 <!DOCTYPE html>
 <html lang="it">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Mario Chiappini | CV</title>
-    <link rel="stylesheet" href="style.css">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;900&display=swap" rel="stylesheet">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CV | Mario Chiappini</title>
+<meta name="description" content="Portfolio di Mario Chiappini: data engineering, backend e sicurezza informatica.">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Instrument+Sans:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <div class="page-wrapper">
-        <header class="hero">
-            <div id="particles-js"></div>
-            <nav class="top-nav">
-                <a href="index.html" class="nav-button">Home</a>
-                <a href="about.html" class="nav-button">About Me</a>
-            </nav>
-            <div class="hero-content">
-                <h1>Curriculum Vitae</h1>
-                <p class="subtitle">Mario Chiappini</p>
-            </div>
-        </header>
-
-        <main>
-            <section id="cv" class="fade-in-section">
-                <h2>Profilo Professionale</h2>
-                <p>
-                    Sviluppatore software con esperienza in linguaggi come <strong>Python</strong>, <strong>C</strong>, <strong>Java</strong>, <strong>HTML</strong>, <strong>CSS</strong> e <strong>JavaScript</strong>.
-                    Appassionato di tecnologie moderne e automazione, con forte attenzione alla sicurezza informatica e all’efficienza del codice.
-                </p>
-            </section>
-
-            <section id="experience" class="fade-in-section">
-                <h2>Esperienza Lavorativa</h2>
-                <ul>
-                    <li>
-                        <strong>Cuoco </strong> – (2015 – 2024)
-                        <br>esperienza nella preparazione e presentazione di piatti di alta qualità. Competente nella gestione della cucina, nella selezione degli ingredienti e nel mantenimento degli standard di igiene e sicurezza alimentare.
-                    </li>
-                    <li>
-                        <strong>Sviluppatore </strong> – Freelance  (2025 - presente)
-                        <br>Progettazione e sviluppo di applicazioni web e script di automazione in Python.
-                </ul>
-            </section>
-
-            <section id="education" class="fade-in-section">
-                <h2>Istruzione</h2>
-                <ul>
-                    <li>
-                        <strong>Laurea Triennale in Informatica</strong> – Università di Tor Vergata Roma (2022–2025)
-                    </li>
-                    <li>
-                        <strong>Laurea Magistrale in Informatica (In corso)</strong> – (2025 - Presente)
-                    </li>
-                </ul>
-            </section>
-
-            <section id="skills" class="fade-in-section">
-                <h2>Competenze Tecniche</h2>
-                <ul>
-                    <li>Python, JavaScript, HTML5, CSS3</li>
-                    <li>Git, GitHub, Visual Studio Code</li>
-                    <li>Linux, Windows, reti e sicurezza</li>
-                </ul>
-            </section>
-
-            <section id="contacts" class="fade-in-section">
-                <h2>Contatti</h2>
-                <p>Email: <a href="mailto:mrchppn0@gmail.com">mrchppn0@gmail.com</a></p>
-                <p>LinkedIn: <a href="https://www.linkedin.com/in/mario-chiappini-a55146272/" target="_blank" rel="noopener">Profilo</a></p>
-                <p>GitHub: <a href="https://github.com/Mariochiappini1996" target="_blank" rel="noopener noreferrer">Profilo</a></p>
-            </section>
-        </main>
-
-        <footer class="fade-in-section">
-            <p>&copy; 2025 Mario Chiappini. Tutti i diritti riservati.</p>
-        </footer>
-    </div>
-
-    <script src="https://cdn.jsdelivr.net/npm/tsparticles@2.9.3/tsparticles.bundle.min.js"></script>
-    <script src="particles-config.js"></script>
-    <script src="script.js"></script>
+<header class="bar wrap"><a class="brand" href="index.html">Mario Chiappini</a><nav><a href="index.html">Home</a><a href="about.html">Chi sono</a><a href="cv.html" aria-current="page">CV</a></nav></header>
+<main class="wrap">
+<section class="hero"><h1>Curriculum vitae</h1>
+<p class="lead">Sviluppatore software con attenzione alla sicurezza informatica, all’automazione e all’efficienza del codice.</p>
+<p class="actions"><button class="btn" onclick="print()">Stampa o salva in PDF</button></p></section>
+<section><h2>Esperienza</h2><ol class="timeline"><li><time>2025 – oggi</time><div><h3>Sviluppatore freelance</h3><p>Progettazione e sviluppo di applicazioni web e script di automazione in Python.</p></div></li><li><time>2015 – 2024</time><div><h3>Cuoco</h3><p>Preparazione e presentazione di piatti di alta qualità, gestione della cucina, selezione degli ingredienti, igiene e sicurezza alimentare.</p></div></li></ol></section>
+<section><h2>Istruzione</h2><ol class="timeline"><li><time>2025 – oggi</time><div><h3>Laurea magistrale in Informatica</h3><p>Università di Roma Tor Vergata, in corso.</p></div></li><li><time>2022 – 2025</time><div><h3>Laurea triennale in Informatica</h3><p>Università di Roma Tor Vergata, 100/110.</p></div></li></ol></section>
+<section><h2>Competenze</h2><h3>Linguaggi</h3><ul class="tags"><li>Python</li><li>C</li><li>Java</li><li>JavaScript</li><li>HTML5</li><li>CSS3</li></ul><h3>Dati e backend</h3><ul class="tags"><li>Apache Spark</li><li>MongoDB</li><li>MLflow</li><li>FastAPI</li></ul><h3>Sicurezza</h3><ul class="tags"><li>Reti e sicurezza</li><li>Crittografia</li><li>STRIDE</li></ul><h3>Strumenti</h3><ul class="tags"><li>Git</li><li>GitHub</li><li>Linux</li><li>Windows</li><li>VS Code</li></ul></section>
+</main>
+<footer class="wrap"><p>© <span id="year">2026</span> Mario Chiappini</p>
+<p class="links"><a href="mailto:mrchppn0@gmail.com">Email</a><a href="https://github.com/Mariochiappini1996" target="_blank" rel="noopener">GitHub</a><a href="https://www.linkedin.com/in/mario-chiappini-a55146272/" target="_blank" rel="noopener">LinkedIn</a><a href="https://www.instagram.com/mariochiappini_/" target="_blank" rel="noopener">Instagram</a><a href="https://www.vinted.it/member/64530066" target="_blank" rel="noopener">Vinted</a></p></footer>
+<script src="script.js"></script>
 </body>
 </html>

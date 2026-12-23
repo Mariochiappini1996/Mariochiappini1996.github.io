@@ -1,63 +1,36 @@
 <!DOCTYPE html>
 <html lang="it">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Mario Chiappini | Portfolio</title>
-    <link rel="stylesheet" href="style.css">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;900&display=swap" rel="stylesheet">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Portfolio | Mario Chiappini</title>
+<meta name="description" content="Portfolio di Mario Chiappini: data engineering, backend e sicurezza informatica.">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Instrument+Sans:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-
-    <div class="page-wrapper">
-        <header class="hero" id="hero">
-            <div id="particles-js"></div>
-            <nav class="top-nav">
-                <a href="about.html" class="nav-button">About Me</a>
-                <a href="cv.html" class="nav-button">CV</a>
-            </nav>
-            <div class="hero-content">
-                <h1>Ciao, sono Mario</h1>
-                <p class="subtitle">Sviluppatore Software & Appassionato di Tecnologia</p>
-                <div class="social-links">
-                    <a href="https://github.com/Mariochiappini1996" target="_blank" rel="noopener noreferrer">GitHub</a>
-                    <a href="https://www.linkedin.com/in/mario-chiappini-a55146272/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-                    <a href="https://www.instagram.com/mariochiappini_/" target="_blank" rel="noopener noreferrer">Instagram</a>
-                    <a href="https://www.vinted.it/member/64530066" target="_blank" rel="noopener noreferrer">Vinted</a>
-                    <a href="mailto:mrchppn0@gmail.com">Email</a>
-                </div>
-            </div>
-        </header>
-
-        <main>
-            <section id="profile-picture" class="fade-in-section">
-                <img src="images/profile.png" alt="La tua immagine profilo" class="profile-img">
-            </section>
-            <section id="about" class="fade-in-section">
-                <h2>Su di me</h2>
-                <p>
-                    Sono uno sviluppatore con una passione per la creazione di soluzioni software efficienti e innovative. Mi specializzo in Sviluppo in Python e sono sempre alla ricerca di nuove sfide per migliorare le mie competenze. Questo portfolio mostra alcuni dei progetti a cui ho lavorato.
-                </p>
-            </section>
-
-            <section id="projects" class="fade-in-section">
-                <h2>I Miei Progetti Recenti</h2>
-                <p class="projects-intro">Questi sono i miei repository pubblici più recenti. </p>
-                <p>Per leggerli tutti non dimenticare di visitare il mio profilo <a href="https://github.com/Mariochiappini1996" target="_blank" rel="noopener noreferrer">GitHub</a>
-                </p>
-                <div id="repos-grid" class="grid-container"></div>
-            </section>
-        </main>
-
-        <footer class="fade-in-section">
-            <p>&copy; 2025 Mario Chiappini. Realizzato con ❤️ e codice.</p>
-        </footer>
-    </div>
-
-    <script src="https://cdn.jsdelivr.net/npm/tsparticles@2.9.3/tsparticles.bundle.min.js"></script>
-    <script src="particles-config.js"></script>
-    <script src="script.js"></script>
+<header class="bar wrap"><a class="brand" href="index.html">Mario Chiappini</a><nav><a href="index.html" aria-current="page">Home</a><a href="about.html">Chi sono</a><a href="cv.html">CV</a></nav></header>
+<main class="wrap">
+<section class="hero">
+<h1>Ciao, sono Mario. Costruisco sistemi che trattano bene i dati.</h1>
+<p class="lead">Studente magistrale in Informatica a Tor Vergata. Cerco un ruolo junior in data engineering, backend o sicurezza, a Roma o da remoto.</p>
+<p class="actions"><a class="btn" href="#progetti">Guarda i progetti</a><a class="btn ghost" href="mailto:mrchppn0@gmail.com">Scrivimi</a></p>
+<div class="hash">
+<label for="msg">La crittografia è il mio filo conduttore. Scrivi qualcosa e guarda la sua impronta SHA-256.</label>
+<input id="msg" value="Ciao Mario" autocomplete="off">
+<output id="digest" for="msg" aria-live="off"></output>
+</div>
+</section>
+<section id="progetti"><h2>Progetti in evidenza</h2>
+<details name="p"><summary><h3>UniTorV E-Vote</h3><span>Voto elettronico su blockchain</span></summary><div><p>Piattaforma di voto sviluppata in ambito accademico, con analisi delle minacce STRIDE, architettura a zone IEC 62443, correzioni di sicurezza e monitoraggio dei log assistito da un LLM.</p><ul class="tags"><li>Blockchain</li><li>STRIDE</li><li>IEC 62443</li><li>Ollama</li></ul></div></details><details name="p"><summary><h3>Big Data Systems Soccer</h3><span>Data engineering e machine learning</span></summary><div><p>Data lake a livelli Bronze, Silver e Gold, analisi con Apache Spark e FP-Growth, agenti LLM e un motore di previsione per i Mondiali 2026, con API e interfaccia web.</p><ul class="tags"><li>Spark</li><li>MongoDB</li><li>MLflow</li><li>LangChain</li><li>FastAPI</li><li>React</li></ul></div></details><details name="p"><summary><h3>Firme di Schnorr</h3><span>Studio di crittografia</span></summary><div><p>Approfondimento dell’articolo di Schnorr del 1991: protocollo di autenticazione, trasformata di Fiat–Shamir, attacco di de Rooij e correzione, fino a EdDSA e Bitcoin Taproot.</p><ul class="tags"><li>Crittografia</li><li>LaTeX</li></ul></div></details></section>
+<section><h2>Da GitHub</h2>
+<div id="filters" class="filters" role="group" aria-label="Filtra per linguaggio"></div>
+<div id="repos" class="repos" aria-live="polite"><p>Carico i repository…</p></div>
+</section>
+</main>
+<footer class="wrap"><p>© <span id="year">2026</span> Mario Chiappini</p>
+<p class="links"><a href="mailto:mrchppn0@gmail.com">Email</a><a href="https://github.com/Mariochiappini1996" target="_blank" rel="noopener">GitHub</a><a href="https://www.linkedin.com/in/mario-chiappini-a55146272/" target="_blank" rel="noopener">LinkedIn</a><a href="https://www.instagram.com/mariochiappini_/" target="_blank" rel="noopener">Instagram</a><a href="https://www.vinted.it/member/64530066" target="_blank" rel="noopener">Vinted</a></p></footer>
+<script src="script.js"></script>
 </body>
 </html>
